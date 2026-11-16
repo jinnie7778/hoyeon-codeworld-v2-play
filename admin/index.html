@@ -4,11 +4,11 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>호연 코드월드 · 교사 콘솔</title>
-    <script type="module" crossorigin src="../assets/admin-CUMatEfi.js"></script>
+    <script type="module" crossorigin src="../assets/admin-kuMGufoO.js"></script>
     <link rel="modulepreload" crossorigin href="../assets/balance-COU0panM.js">
     <link rel="modulepreload" crossorigin href="../assets/credential-reset-V0i8-0Y3.js">
     <link rel="modulepreload" crossorigin href="../assets/ranking-menu-B8UmXpiY.js">
-    <link rel="stylesheet" crossorigin href="../assets/admin-tdolPxvD.css">
+    <link rel="stylesheet" crossorigin href="../assets/admin-CFm-yD7Y.css">
   </head>
   <body>
     <main class="admin-root">
@@ -28,6 +28,7 @@
             <button type="button" data-section="overview" aria-current="page">수업 대시보드</button>
             <button type="button" data-section="students-panel">학생 관리</button>
             <button type="button" data-section="progress-panel">학습 진도</button>
+            <button type="button" data-section="analysis-panel">학습 분석</button>
             <button type="button" data-section="submissions-panel">제출 코드</button>
             <button type="button" data-section="actions-panel">차시 · 보상</button>
             <button type="button" data-section="tickets-panel">뽑기권</button>
@@ -42,6 +43,7 @@
         </header>
         <p id="dashboard-status" class="notice" role="status" aria-live="polite"></p>
         <section id="overview" class="page-panel"><h3>학습 현황 요약</h3><p class="muted">저장된 학습·제출 기록 기준입니다. 접속 상태와 현재 작성 중인 코드는 아직 수집되지 않습니다.</p><div id="dashboard-metrics" class="metric-grid"></div><div id="class-summary" class="table-wrap"></div></section>
+        <section id="analysis-panel" class="page-panel" hidden><h3>학습 분석</h3><div id="teacher-analytics"></div></section>
         <section id="students-panel" class="page-panel" hidden><div class="section-heading"><h3>학생 관리</h3><span id="student-count" class="muted"></span></div><div class="table-wrap"><table><thead><tr><th>학급</th><th>번호</th><th>이름</th><th>계정</th><th>레벨</th><th>XP</th><th>G</th><th>SP</th><th>완료 차시</th><th>상세</th></tr></thead><tbody id="students"></tbody></table></div></section>
         <section id="progress-panel" class="page-panel" hidden>
         <h3>학생별 학습 현황</h3>
